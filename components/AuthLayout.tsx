@@ -31,8 +31,8 @@ export default function AuthLayout({
           <Image
             src="/logos/logo_one.png"
             alt="CapLink Markets"
-            width={1600}
-            height={375}
+            width={1110}
+            height={220}
             priority
             className="h-14 sm:h-16 w-auto max-w-full object-contain"
           />

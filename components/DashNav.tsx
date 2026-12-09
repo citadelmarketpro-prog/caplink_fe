@@ -102,8 +102,8 @@ export default function DashNav() {
  <Image
  src={theme === "dark" ? "/logos/logo_wordmark_dark.png" : "/logos/logo_wordmark.png"}
  alt="CapLink Markets"
- width={1400}
- height={328}
+ width={1110}
+ height={174}
  priority
  className="h-6 sm:h-7 w-auto object-contain"
  />
@@ -241,8 +241,8 @@ export default function DashNav() {
  <Image
  src={theme === "dark" ? "/logos/logo_wordmark_dark.png" : "/logos/logo_wordmark.png"}
  alt="CapLink Markets"
- width={1400}
- height={328}
+ width={1110}
+ height={174}
  className="h-6 w-auto object-contain"
  />
  </Link>

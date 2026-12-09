@@ -30,7 +30,7 @@ export function SessionSpinner() {
  <Image
  src="/logos/logo_two.png"
  alt="CapLink Markets"
- width={630}
+ width={374}
  height={352}
  priority
  className="w-[64px] h-auto object-contain mb-2"

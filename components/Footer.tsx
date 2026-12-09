@@ -77,8 +77,8 @@ export default function Footer() {
               <Image
                 src="/logos/logo_one.png"
                 alt="CapLink Markets"
-                width={1600}
-                height={375}
+                width={1110}
+                height={220}
                 className="h-16 sm:h-20 w-auto max-w-full object-contain"
               />
             </Link>
