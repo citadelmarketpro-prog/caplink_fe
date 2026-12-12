@@ -59,6 +59,7 @@ export default function Footer() {
     {
       label: t("groupContact"),
       links: [
+        { label: t("linkContactUs"), href: "/contact-us" },
         { label: "support@caplinkmarkets.com", href: "mailto:support@caplinkmarkets.com" },
       ],
     },
