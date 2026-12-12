@@ -350,6 +350,13 @@
     "copyright": "Telif Hakkı © {startYear}-{currentYear} CapLink Markets - Your Social Investment Network, Tüm hakları saklıdır."
   },
   "nav": {
+    "markets": "Piyasalar",
+    "marketStocks": "Hisse Senetleri",
+    "marketCrypto": "Kripto",
+    "marketEtfs": "ETF'ler",
+    "marketIndices": "Endeksler",
+    "marketCommodities": "Emtialar",
+    "marketCurrencies": "Dövizler",
     "aboutUs": "Hakkımızda",
     "leader": "Lider",
     "userGuide": "Kullanım Kılavuzu",

@@ -350,6 +350,13 @@
     "copyright": "Copyright © {startYear}-{currentYear} CapLink Markets - Your Social Investment Network, Minden jog fenntartva."
   },
   "nav": {
+    "markets": "Piacok",
+    "marketStocks": "Részvények",
+    "marketCrypto": "Kripto",
+    "marketEtfs": "ETF-ek",
+    "marketIndices": "Indexek",
+    "marketCommodities": "Nyersanyagok",
+    "marketCurrencies": "Devizák",
     "aboutUs": "Rólunk",
     "leader": "Vezető",
     "userGuide": "Felhasználói útmutató",

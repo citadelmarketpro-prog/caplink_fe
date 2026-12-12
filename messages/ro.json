@@ -350,6 +350,13 @@
     "copyright": "Copyright © {startYear}-{currentYear} CapLink Markets - Your Social Investment Network, Toate drepturile rezervate."
   },
   "nav": {
+    "markets": "Piețe",
+    "marketStocks": "Acțiuni",
+    "marketCrypto": "Cripto",
+    "marketEtfs": "ETF-uri",
+    "marketIndices": "Indici",
+    "marketCommodities": "Mărfuri",
+    "marketCurrencies": "Valute",
     "aboutUs": "Despre noi",
     "leader": "Lider",
     "userGuide": "Ghid utilizator",

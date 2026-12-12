@@ -350,6 +350,13 @@
     "copyright": "Copyright © {startYear}-{currentYear} CapLink Markets - Your Social Investment Network, Всички права запазени."
   },
   "nav": {
+    "markets": "Пазари",
+    "marketStocks": "Акции",
+    "marketCrypto": "Крипто",
+    "marketEtfs": "ETF фондове",
+    "marketIndices": "Индекси",
+    "marketCommodities": "Стоки",
+    "marketCurrencies": "Валути",
     "aboutUs": "За нас",
     "leader": "Лидер",
     "userGuide": "Ръководство за потребителя",

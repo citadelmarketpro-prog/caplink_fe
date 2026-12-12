@@ -350,6 +350,13 @@
     "copyright": "Copyright © {startYear}-{currentYear} CapLink Markets - Your Social Investment Network, Všechna práva vyhrazena."
   },
   "nav": {
+    "markets": "Trhy",
+    "marketStocks": "Akcie",
+    "marketCrypto": "Krypto",
+    "marketEtfs": "ETF",
+    "marketIndices": "Indexy",
+    "marketCommodities": "Komodity",
+    "marketCurrencies": "Měny",
     "aboutUs": "O nás",
     "leader": "Vedoucí",
     "userGuide": "Uživatelská příručka",

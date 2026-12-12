@@ -350,6 +350,13 @@
     "copyright": "Copyright © {startYear}-{currentYear} CapLink Markets - Your Social Investment Network, Todos los derechos reservados."
   },
   "nav": {
+    "markets": "Mercados",
+    "marketStocks": "Acciones",
+    "marketCrypto": "Cripto",
+    "marketEtfs": "ETF",
+    "marketIndices": "Índices",
+    "marketCommodities": "Materias primas",
+    "marketCurrencies": "Divisas",
     "aboutUs": "Sobre nosotros",
     "leader": "Líder",
     "userGuide": "Guía de usuario",

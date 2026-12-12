@@ -350,6 +350,13 @@
     "copyright": "Copyright © {startYear}-{currentYear} CapLink Markets - Your Social Investment Network, Alle rettigheder forbeholdes."
   },
   "nav": {
+    "markets": "Markeder",
+    "marketStocks": "Aktier",
+    "marketCrypto": "Krypto",
+    "marketEtfs": "ETF'er",
+    "marketIndices": "Indeks",
+    "marketCommodities": "Råvarer",
+    "marketCurrencies": "Valutaer",
     "aboutUs": "Om os",
     "leader": "Leder",
     "userGuide": "Brugervejledning",

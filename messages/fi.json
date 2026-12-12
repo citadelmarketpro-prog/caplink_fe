@@ -350,6 +350,13 @@
     "copyright": "Copyright © {startYear}-{currentYear} CapLink Markets - Your Social Investment Network, Kaikki oikeudet pidätetään."
   },
   "nav": {
+    "markets": "Markkinat",
+    "marketStocks": "Osakkeet",
+    "marketCrypto": "Krypto",
+    "marketEtfs": "ETF:t",
+    "marketIndices": "Indeksit",
+    "marketCommodities": "Raaka-aineet",
+    "marketCurrencies": "Valuutat",
     "aboutUs": "Tietoa meistä",
     "leader": "Johtaja",
     "userGuide": "Käyttöopas",
