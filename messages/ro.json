@@ -350,6 +350,10 @@
     "copyright": "Copyright © {startYear}-{currentYear} CapLink Markets - Your Social Investment Network, Toate drepturile rezervate."
   },
   "nav": {
+    "whyUs": "De ce CapLink Markets",
+    "whyTrader": "MirrorTrader™",
+    "whySmartPortfolios": "Portofolii Smart",
+    "whyProInvestor": "Investitor Pro",
     "markets": "Piețe",
     "marketStocks": "Acțiuni",
     "marketCrypto": "Cripto",

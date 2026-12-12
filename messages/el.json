@@ -350,6 +350,10 @@
     "copyright": "Copyright © {startYear}-{currentYear} CapLink Markets - Your Social Investment Network, Με επιφύλαξη παντός δικαιώματος."
   },
   "nav": {
+    "whyUs": "Γιατί CapLink Markets",
+    "whyTrader": "MirrorTrader™",
+    "whySmartPortfolios": "Smart χαρτοφυλάκια",
+    "whyProInvestor": "Pro επενδυτής",
     "markets": "Αγορές",
     "marketStocks": "Μετοχές",
     "marketCrypto": "Κρυπτονομίσματα",

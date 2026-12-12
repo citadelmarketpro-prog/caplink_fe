@@ -350,6 +350,10 @@
     "copyright": "Copyright © {startYear}-{currentYear} CapLink Markets - Your Social Investment Network, Kaikki oikeudet pidätetään."
   },
   "nav": {
+    "whyUs": "Miksi CapLink Markets",
+    "whyTrader": "MirrorTrader™",
+    "whySmartPortfolios": "Smart-salkut",
+    "whyProInvestor": "Pro-sijoittaja",
     "markets": "Markkinat",
     "marketStocks": "Osakkeet",
     "marketCrypto": "Krypto",

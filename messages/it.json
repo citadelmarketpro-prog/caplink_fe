@@ -350,6 +350,10 @@
     "copyright": "Copyright © {startYear}-{currentYear} CapLink Markets - Your Social Investment Network, Tutti i diritti riservati."
   },
   "nav": {
+    "whyUs": "Perché CapLink Markets",
+    "whyTrader": "MirrorTrader™",
+    "whySmartPortfolios": "Portafogli Smart",
+    "whyProInvestor": "Investitore Pro",
     "markets": "Mercati",
     "marketStocks": "Azioni",
     "marketCrypto": "Cripto",

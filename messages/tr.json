@@ -350,6 +350,10 @@
     "copyright": "Telif Hakkı © {startYear}-{currentYear} CapLink Markets - Your Social Investment Network, Tüm hakları saklıdır."
   },
   "nav": {
+    "whyUs": "Neden CapLink Markets",
+    "whyTrader": "MirrorTrader™",
+    "whySmartPortfolios": "Akıllı Portföyler",
+    "whyProInvestor": "Pro Yatırımcı",
     "markets": "Piyasalar",
     "marketStocks": "Hisse Senetleri",
     "marketCrypto": "Kripto",

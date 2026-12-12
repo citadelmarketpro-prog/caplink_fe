@@ -350,6 +350,10 @@
     "copyright": "Copyright © {startYear}-{currentYear} CapLink Markets - Your Social Investment Network, Sva prava pridržana."
   },
   "nav": {
+    "whyUs": "Zašto CapLink Markets",
+    "whyTrader": "MirrorTrader™",
+    "whySmartPortfolios": "Smart portfelji",
+    "whyProInvestor": "Pro investitor",
     "markets": "Tržišta",
     "marketStocks": "Dionice",
     "marketCrypto": "Kripto",

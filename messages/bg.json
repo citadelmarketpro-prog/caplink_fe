@@ -350,6 +350,10 @@
     "copyright": "Copyright © {startYear}-{currentYear} CapLink Markets - Your Social Investment Network, Всички права запазени."
   },
   "nav": {
+    "whyUs": "Защо CapLink Markets",
+    "whyTrader": "MirrorTrader™",
+    "whySmartPortfolios": "Smart портфолиа",
+    "whyProInvestor": "Pro инвеститор",
     "markets": "Пазари",
     "marketStocks": "Акции",
     "marketCrypto": "Крипто",

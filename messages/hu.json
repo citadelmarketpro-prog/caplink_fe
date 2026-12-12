@@ -350,6 +350,10 @@
     "copyright": "Copyright © {startYear}-{currentYear} CapLink Markets - Your Social Investment Network, Minden jog fenntartva."
   },
   "nav": {
+    "whyUs": "Miért a CapLink Markets",
+    "whyTrader": "MirrorTrader™",
+    "whySmartPortfolios": "Smart portfóliók",
+    "whyProInvestor": "Pro befektető",
     "markets": "Piacok",
     "marketStocks": "Részvények",
     "marketCrypto": "Kripto",

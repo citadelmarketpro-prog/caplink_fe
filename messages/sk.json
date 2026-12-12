@@ -350,6 +350,10 @@
     "copyright": "Copyright © {startYear}-{currentYear} CapLink Markets - Your Social Investment Network, Všetky práva vyhradené."
   },
   "nav": {
+    "whyUs": "Prečo CapLink Markets",
+    "whyTrader": "MirrorTrader™",
+    "whySmartPortfolios": "Smart portfóliá",
+    "whyProInvestor": "Pro investor",
     "markets": "Trhy",
     "marketStocks": "Akcie",
     "marketCrypto": "Krypto",
