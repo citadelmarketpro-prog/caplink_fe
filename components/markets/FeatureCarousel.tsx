@@ -48,16 +48,16 @@ export default function FeatureCarousel({ slides, prevLabel, nextLabel }: { slid
 
         <div className="mt-auto pt-10 flex items-center gap-4">
           <button type="button" onClick={() => go(-1)} aria-label={prevLabel}
-            className="w-[60px] h-[60px] rounded-full border border-[#5fd17a] text-[#5fd17a] flex items-center justify-center hover:bg-[#5fd17a] hover:text-[#001011] transition-colors">
+            className="w-[60px] h-[60px] rounded-full border border-[#06811d]! bg-[#06811d] text-white flex items-center justify-center hover:bg-[#079121] hover:border-[#079121]! transition-colors">
             <ChevronLeft className="w-5 h-5" />
           </button>
           <button type="button" onClick={() => go(1)} aria-label={nextLabel}
-            className="w-[60px] h-[60px] rounded-full border border-[#5fd17a] text-[#5fd17a] flex items-center justify-center hover:bg-[#5fd17a] hover:text-[#001011] transition-colors">
+            className="w-[60px] h-[60px] rounded-full border border-[#06811d]! bg-[#06811d] text-white flex items-center justify-center hover:bg-[#079121] hover:border-[#079121]! transition-colors">
             <ChevronRight className="w-5 h-5" />
           </button>
           <div className="ml-3 flex gap-2" aria-hidden>
             {slides.map((_, k) => (
-              <span key={k} className={`h-1.5 rounded-full transition-all duration-300 ${k === i ? "w-6 bg-[#5fd17a]" : "w-1.5 bg-white/30"}`} />
+              <span key={k} className={`h-1.5 rounded-full transition-all duration-300 ${k === i ? "w-6 bg-[#06811d]" : "w-1.5 bg-white/30"}`} />
             ))}
           </div>
         </div>

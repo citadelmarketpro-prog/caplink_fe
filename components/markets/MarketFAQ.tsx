@@ -25,8 +25,8 @@ export default function MarketFAQ({ tabs }: { tabs: FaqTab[] }) {
             onClick={() => { setTab(k); setOpen(null); }}
             className={`h-[46px] px-6 rounded-full border text-[16px] font-medium transition-colors ${
               k === tab
-                ? "border-[#5fd17a] text-[#5fd17a] ring-2 ring-[#5fd17a]/40 ring-offset-2 ring-offset-[#001011]"
-                : "border-white/20 text-white/75 hover:text-white hover:border-white/40"
+                ? "border-[#06811d]! bg-[#06811d] text-white ring-2 ring-[#06811d]/40 ring-offset-2 ring-offset-[#001011]"
+                : "border-white/20! text-white/75 hover:text-white hover:border-white/40!"
             }`}
           >
             {t.label}

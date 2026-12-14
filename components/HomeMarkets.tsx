@@ -88,7 +88,7 @@ export default function HomeMarkets() {
                   aria-selected={active}
                   onClick={() => setTab(k)}
                   className={`h-[52px] sm:h-[58px] min-w-[96px] sm:min-w-[150px] px-5 sm:px-8 rounded-full text-[17px] sm:text-[20px] font-medium transition-colors duration-300 ${
-                    active ? "bg-[#5fd17a] text-[#001011]" : "border border-white/15 bg-white/[0.06] text-white/60 hover:text-white"
+                    active ? "bg-[#06811d] text-white" : "border border-white/15! bg-white/[0.06] text-white/60 hover:text-white"
                   }`}
                 >
                   {t(`tab_${k}`)}
@@ -129,15 +129,15 @@ export default function HomeMarkets() {
               </div>
 
               <p className="mt-6 text-[15px] leading-[1.6] text-white/60">
-                {t(`${tab}Disclaimer`)}{" "}
+                {tab === "crypto" && <>{t("cryptoDisclaimer")}{" "}</>}
                 <Link href="/terms" className="underline underline-offset-4 hover:text-white">{t("feesLink")}</Link>
               </p>
 
               <div className="mt-7 flex flex-col sm:flex-row gap-3 sm:gap-4">
-                <Link href="/sign-up" className="btn-fx inline-flex sm:flex-1 items-center justify-center h-[58px] px-8 rounded-full bg-[#5fd17a] text-[#001011] text-[18px] font-semibold hover:bg-[#74dd8c]">
+                <Link href="/sign-up" className="btn-fx inline-flex sm:flex-1 items-center justify-center h-[58px] px-8 rounded-full btn-fx-primary text-[18px] font-semibold">
                   {t("cta")}
                 </Link>
-                <Link href={cfg.href} className="btn-fx inline-flex items-center justify-center gap-2 h-[58px] px-8 rounded-full border border-white/30 text-white text-[16px] font-semibold hover:border-[#5fd17a] hover:text-[#5fd17a]">
+                <Link href={cfg.href} className="btn-fx inline-flex items-center justify-center gap-2 h-[58px] px-8 rounded-full border border-white/30! text-white text-[16px] font-semibold hover:border-[#06811d]! hover:bg-[#06811d] hover:text-white">
                   {t(`${tab}Explore`)} <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>

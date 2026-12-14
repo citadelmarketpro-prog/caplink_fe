@@ -124,7 +124,7 @@ const CONFIG: Record<Market, MarketConfig> = {
 
 const WRAP = "max-w-[1240px] mx-auto px-6 lg:px-10";
 const PILL = "btn-fx btn-fx-primary inline-flex items-center justify-center gap-2 h-[56px] px-9 rounded-full text-[16px] font-bold";
-const OUTLINE = "btn-fx inline-flex items-center justify-center h-[56px] px-9 rounded-full border border-white/40 text-white text-[16px] font-semibold hover:border-[#5fd17a] hover:text-[#5fd17a]";
+const OUTLINE = "btn-fx inline-flex items-center justify-center h-[56px] px-9 rounded-full border border-white/40! text-white text-[16px] font-semibold hover:border-[#06811d]! hover:bg-[#06811d] hover:text-white";
 const H2 = "text-[34px] sm:text-[44px] lg:text-[56px] leading-[1.08] font-bold tracking-[-0.02em] text-white";
 const Dot = () => <span className="text-[#5fd17a]">.</span>;
 

@@ -325,7 +325,7 @@ export default async function SmartPortfolioPage() {
                       ))}
                     </span>
                   </div>
-                  <Link href="/sign-up" className="mt-5 inline-flex items-center justify-center gap-2 h-[42px] rounded-full border border-[#001011] text-[13px] font-bold text-[#001011] hover:bg-[#001011] hover:text-white transition-colors">
+                  <Link href="/sign-up" className="mt-5 inline-flex items-center justify-center gap-2 h-[42px] rounded-full border border-[#06811d]! text-[13px] font-bold text-[#06811d] hover:bg-[#06811d] hover:text-white transition-colors">
                     {t("pickCta")} <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>
