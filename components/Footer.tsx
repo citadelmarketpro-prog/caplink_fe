@@ -156,6 +156,9 @@ export default function Footer() {
           <p className="text-[16px] font-bold text-[#333333] mb-4">
             {t("disclaimerTitle")}
           </p>
+          <p className="text-[14px] mb-3 leading-[1.85] text-[#888888]">
+            {t("disclaimerP1")}
+          </p>
           <p className="text-[14px] leading-[1.85] text-[#888888]">
             {t("disclaimerP2")}
           </p>
