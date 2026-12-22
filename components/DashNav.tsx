@@ -397,7 +397,7 @@ function NotificationDropdown({ onClose }: { onClose: () => void }) {
  {n.title}
  </p>
  {n.body && (
- <p className="text-[12px] text-[#666666] dark:text-white/80 leading-snug mb-1">{n.body}</p>
+ <p className="text-[12px] text-[#666666] dark:text-white/80 leading-snug whitespace-pre-line break-words mb-1">{n.body}</p>
  )}
  <p className="text-[11px] text-[#aaaaaa] dark:text-white/55 text-right">{timeAgo(n.created_at)}</p>
  </div>

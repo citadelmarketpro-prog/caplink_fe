@@ -180,7 +180,7 @@ export default function NotificationsPage() {
  <p className="text-[13.5px] font-bold text-[#001011] dark:text-white leading-snug">{n.title}</p>
  {!n.is_read && <span className="w-2 h-2 rounded-full bg-[#06811d] shrink-0 mt-1.5" />}
  </div>
- {n.body && <p className="text-[12.5px] text-[#666666] dark:text-white/80 leading-snug mt-0.5">{n.body}</p>}
+ {n.body && <p className="text-[12.5px] text-[#666666] dark:text-white/80 leading-snug whitespace-pre-line break-words mt-0.5">{n.body}</p>}
  <p className="text-[11px] text-[#aaaaaa] dark:text-white/55 mt-1.5">{timeAgo(n.created_at)}</p>
  </div>
  </div>

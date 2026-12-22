@@ -231,7 +231,7 @@ function NotificationDropdown({ onClose }: { onClose: () => void }) {
  </div>
  <div className="flex-1 min-w-0">
  <p className="text-[13px] font-semibold text-[#001011] dark:text-white leading-snug mb-0.5">{n.title}</p>
- {n.body && <p className="text-[12px] text-[#666666] dark:text-white/80 leading-snug mb-1">{n.body}</p>}
+ {n.body && <p className="text-[12px] text-[#666666] dark:text-white/80 leading-snug whitespace-pre-line break-words mb-1">{n.body}</p>}
  <p className="text-[11px] text-[#aaaaaa] dark:text-white/55 text-right">{timeAgo(n.created_at)}</p>
  </div>
  {!n.is_read && <span className="w-2 h-2 rounded-full bg-[#16a34a] shrink-0 mt-1.5" />}
